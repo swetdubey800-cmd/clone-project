@@ -16,10 +16,10 @@ const CategoryPages = {
     "Study Materials": "study.html"
 };
 
-/* ================= SAFE PRODUCTS ================= */
+
 const SAFE_PRODUCTS = typeof PRODUCTS !== "undefined" ? PRODUCTS : {};
 
-/* ================= SEARCH FUNCTION ================= */
+/*  SEARCH */
 function search() {
     const value = input.value.trim().toLowerCase();
     if (!value) return;
@@ -43,7 +43,7 @@ function search() {
     alert("No result found");
 }
 
-/* ================= EVENTS ================= */
+/*  EVENTS  */
 if (searchbtn && input) {
     searchbtn.addEventListener("click", search);
 
@@ -59,7 +59,7 @@ if (searchbtn && input) {
     });
 }
 
-/* ================= SEARCH SUGGESTIONS ================= */
+/*  SEARCH SUGGESTIONS  */
 function showSuggestions(value) {
     if (!suggestionBox) return;
 
